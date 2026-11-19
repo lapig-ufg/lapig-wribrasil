@@ -1,0 +1,520 @@
+<!-- ═══════════════════════════════════════════════════════
+       STATIC PRODUCTS — REPORTS, SCRIPTS & DATA
+  ═══════════════════════════════════════════════════════ -->
+<section class="section reveal" id="produtos-estaticos" style="padding-top: 1.5rem;">
+  <div class="section__inner">
+    <!-- PRODUCT CARDS GRID -->
+    <div class="static-products-grid">
+      <!-- 1. TECHNICAL REPORT -->
+      <div class="static-card fade-up">
+        <div class="static-card__header">
+          <div class="static-card__icon-box">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+          </div>
+          <div>
+
+            <h3 class="static-card__title">Technical Report (Product 1)</h3>
+          </div>
+        </div>
+        <p class="static-card__desc">
+          Official progress report <em>"Product 1 — Detailed Sampling Plan and Sampling Improvement Strategies"</em> (August 17, 2026), detailing sample expansion, L2-renormalized cosine similarity, SOM Bayesian filtering, CBERS-4A visual inspection, and field campaign strategy.
+        </p>
+        <div class="static-card__actions">
+          <a href="{{ '/material_suplementar/Report_Product_1_WRI_LAPIG_20260817_EN.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" class="btn-static-download" title="Download Technical Report (PDF)">
+            <span>Download Report (PDF)</span>
+            <small class="badge-status badge-status--ready">569 KB</small>
+          </a>
+        </div>
+      </div>
+
+      <!-- 1b. TECHNICAL REPORT (PRODUCT 2) -->
+      <div class="static-card fade-up">
+        <div class="static-card__header">
+          <div class="static-card__icon-box">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+          </div>
+          <div>
+
+            <h3 class="static-card__title">Technical Report (Product 2)</h3>
+          </div>
+        </div>
+        <p class="static-card__desc">
+          Progress report <em>"Product 2 — Field and Image-Based Sample Collection"</em>, covering the pasture mapping training set (2020–2025), the pasture condition series with SOM triage, the 2025a / 2025b pasture maps, and the field campaign planning.
+        </p>
+        <div class="static-card__actions">
+          <span class="btn-static-download btn-static-download--disabled" title="The Product 2 report will be available soon">
+            <span>Download Report (PDF)</span>
+            <small class="badge-status">Coming soon</small>
+          </span>
+        </div>
+      </div>
+
+      <!-- 2. PRESENTATION -->
+      <div class="static-card fade-up">
+        <div class="static-card__header">
+          <div class="static-card__icon-box">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+          </div>
+          <div>
+
+            <h3 class="static-card__title">Presentation Deck</h3>
+          </div>
+        </div>
+        <p class="static-card__desc">
+          Executive and technical slide deck: <em>"Scaling Ground Truth"</em> — summarizing findings, temporal evolution of typologies (2019–2025),
+          comparative accuracy charts, and field validation statistics.
+        </p>
+        <div class="static-card__actions">
+          <a href="{{ '/material_suplementar/Scaling_Ground_Truth_wribrasil.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" class="btn-static-download" title="Download Presentation Slides (PDF)">
+            <span>Download Slides (PDF)</span>
+            <small class="badge-status badge-status--ready">11 MB</small>
+          </a>
+        </div>
+      </div>
+
+      <!-- 3. GOOGLE EARTH ENGINE ASSETS -->
+      <div class="static-card static-card--wide fade-up">
+        <div class="static-card__header">
+          <div class="static-card__icon-box">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
+          </div>
+          <div>
+
+            <h3 class="static-card__title">Google Earth Engine Assets</h3>
+          </div>
+        </div>
+        <p class="static-card__desc">
+          Cloud-processed raster image collections and feature datasets available in LAPIG/WRI Earth Engine repositories:
+        </p>
+        <div class="asset-list">
+          <div class="asset-item">
+            <div class="asset-item__info">
+              <strong>Pasture Condition (Sentinel-2 / CVP 2025)</strong>
+              <code>projects/ee-gpw-app/assets/lapig_cerrado_s2_pasture_cvp_2025</code>
+            </div>
+            <button class="btn-copy-asset" onclick="navigator.clipboard.writeText('projects/ee-gpw-app/assets/lapig_cerrado_s2_pasture_cvp_2025'); this.innerText='Copied!'; setTimeout(()=>this.innerText='Copy ID', 2000)">Copy ID</button>
+          </div>
+
+          <div class="asset-item">
+            <div class="asset-item__info">
+              <strong>MapBiomas 10m Stable Pasture Map (Col. 4 | 2020–2025)</strong>
+              <code>projects/ee-vieiramesquita-mapbiomas/assets/mapbiomas_brasil_10m_pasture_col4_stable_2020_2025</code>
+            </div>
+            <button class="btn-copy-asset" onclick="navigator.clipboard.writeText('projects/ee-vieiramesquita-mapbiomas/assets/mapbiomas_brasil_10m_pasture_col4_stable_2020_2025'); this.innerText='Copied!'; setTimeout(()=>this.innerText='Copy ID', 2000)">Copy ID</button>
+          </div>
+
+          <div class="asset-item">
+            <div class="asset-item__info">
+              <strong>Stratified Samples (50k) with Collection 11 Classes (2025 & Mode 2020–2025)</strong>
+              <code>projects/ee-gpw-app/assets/lapig_pontos_estratificados_cvp_2025_50k_with_MapBiomasC11_fixed</code>
+            </div>
+            <button class="btn-copy-asset" onclick="navigator.clipboard.writeText('projects/ee-gpw-app/assets/lapig_pontos_estratificados_cvp_2025_50k_with_MapBiomasC11_fixed'); this.innerText='Copied!'; setTimeout(()=>this.innerText='Copy ID', 2000)">Copy ID</button>
+          </div>
+
+          <div class="asset-item">
+            <div class="asset-item__info">
+              <strong>LAPIG 2025 Pasture Maps · 2025a and 2025b (10 m, encoded in one band) · Product 2</strong>
+              <code>projects/ee-anapaulam/assets/WRI_BR/pasture_2025ab_codigo_v2</code>
+              <small style="display: block; margin-top: 0.35rem; color: var(--color-muted); line-height: 1.5;">
+                Band <code>b1</code> = 5 × class<sub>a</sub> + class<sub>b</sub>, with probability classes 0 = no data, 1 = ≤ 40, 2 = 41–50, 3 = 51–60, 4 = ≥ 61.
+                Pasture (probability ≥ 51): 2025a = <code>b1.divide(5).floor().gte(3)</code>; 2025b = <code>b1.mod(5).gte(3)</code>.
+              </small>
+            </div>
+            <button class="btn-copy-asset" onclick="navigator.clipboard.writeText('projects/ee-anapaulam/assets/WRI_BR/pasture_2025ab_codigo_v2'); this.innerText='Copied!'; setTimeout(()=>this.innerText='Copy ID', 2000)">Copy ID</button>
+          </div>
+
+          <div class="asset-item">
+            <div class="asset-item__info">
+              <strong>MapBiomas 10m Land Cover (Col. 4 · 2025 band, class 15 = Pasture) · Product 2 reference map</strong>
+              <code>projects/mapbiomas-public/assets/brazil/lulc_10m/collection4/mapbiomas_10m_collection4_coverage_v1</code>
+            </div>
+            <button class="btn-copy-asset" onclick="navigator.clipboard.writeText('projects/mapbiomas-public/assets/brazil/lulc_10m/collection4/mapbiomas_10m_collection4_coverage_v1'); this.innerText='Copied!'; setTimeout(()=>this.innerText='Copy ID', 2000)">Copy ID</button>
+          </div>
+
+          <div class="asset-item">
+            <div class="asset-item__info">
+              <strong>Global Pasture Watch v1 Grassland Classes (30 m · 2022: 1 cultivated, 2 natural / semi-natural) · Product 2 reference map</strong>
+              <code>projects/global-pasture-watch/assets/ggc-30m/v1/grassland_c</code>
+            </div>
+            <button class="btn-copy-asset" onclick="navigator.clipboard.writeText('projects/global-pasture-watch/assets/ggc-30m/v1/grassland_c'); this.innerText='Copied!'; setTimeout(()=>this.innerText='Copy ID', 2000)">Copy ID</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. SCRIPTS (GEE & PYTHON) -->
+      <div class="static-card static-card--wide fade-up">
+        <div class="static-card__header">
+          <div class="static-card__icon-box">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+          </div>
+          <div>
+
+            <h3 class="static-card__title">Scripts</h3>
+          </div>
+        </div>
+        <p class="static-card__desc">
+          Open algorithms in Google Earth Engine Code Editor and Python/DuckDB routines for end-to-end reproduction:
+        </p>
+
+        <!-- Sub-block GEE -->
+        <h4 class="static-subheading">Scripts (Google Earth Engine)</h4>
+        <div class="script-links-grid">
+          <a href="https://code.earthengine.google.com/0502efbe5908928e33f5ccbaaa12a105" target="_blank" rel="noopener noreferrer" class="script-link-item">
+            <div class="script-link-item__text">
+              <strong>Stable Pasture Export (2020–2025)</strong>
+              <small>MapBiomas 10m (Collection 4)</small>
+            </div>
+            <span class="script-link-item__arrow">Open in GEE &#x2197;</span>
+          </a>
+
+          <a href="https://code.earthengine.google.com/dce31c4554bc9bedc8b0557d0bd0a7f1" target="_blank" rel="noopener noreferrer" class="script-link-item">
+            <div class="script-link-item__text">
+              <strong>Annual EVI Mean for Pastures (Sentinel-2)</strong>
+              <small>Monthly medians with 15-day moving window</small>
+            </div>
+            <span class="script-link-item__arrow">Open in GEE &#x2197;</span>
+          </a>
+
+          <a href="https://code.earthengine.google.com/9e3b4b31c4bca9b13e2fba25a0f9bc36" target="_blank" rel="noopener noreferrer" class="script-link-item">
+            <div class="script-link-item__text">
+              <strong>Stratified Random Sampling (50k points)</strong>
+              <small>Based on Pasture Vigor Condition (CVP 2025)</small>
+            </div>
+            <span class="script-link-item__arrow">Open in GEE &#x2197;</span>
+          </a>
+
+          <a href="https://code.earthengine.google.com/f0f483bdb7379d2605d2e0d65090fcf6" target="_blank" rel="noopener noreferrer" class="script-link-item">
+            <div class="script-link-item__text">
+              <strong>Monthly Spectral Series Extraction (Sentinel-2)</strong>
+              <small>2019–2025 · 50k Samples</small>
+            </div>
+            <span class="script-link-item__arrow">Open in GEE &#x2197;</span>
+          </a>
+
+          <a href="https://code.earthengine.google.com/7ae7438f8cdee355158da9cd400e9bbb" target="_blank" rel="noopener noreferrer" class="script-link-item">
+            <div class="script-link-item__text">
+              <strong>Alpha Earth Embeddings Series Extraction</strong>
+              <small>2019–2025 · 50k Samples (64-dimensional vectors)</small>
+            </div>
+            <span class="script-link-item__arrow">Open in GEE &#x2197;</span>
+          </a>
+        </div>
+
+        <!-- Sub-block Python GitHub -->
+        <h4 class="static-subheading" style="margin-top: 1.2rem;">Local Processing Scripts (Python & DuckDB on GitHub)</h4>
+        <div class="script-links-grid">
+          <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/dados/scripts/gerar_top3_pivotada_50k.py" target="_blank" rel="noopener noreferrer" class="script-link-item script-link-item--github">
+            <div class="script-link-item__text">
+              <strong>gerar_top3_pivotada_50k.py</strong>
+              <small>Dot-product computation, Top-3 ranking, Md3 metric, and Parquet/CSV/JSON exports (50k Series · 350k total)</small>
+            </div>
+            <span class="script-link-item__arrow">View on GitHub &#x2197;</span>
+          </a>
+
+          <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/dados/scripts/gerar_top3_pivotada_11k.py" target="_blank" rel="noopener noreferrer" class="script-link-item script-link-item--github">
+            <div class="script-link-item__text">
+              <strong>gerar_top3_pivotada_12k.py</strong>
+              <small>12k-Series pipeline: MapBiomas union (Col11 + 85k), coordinate correction, dot product, and Md3 exports (88k total)</small>
+            </div>
+            <span class="script-link-item__arrow">View on GitHub &#x2197;</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 5. GENERATED DATASETS -->
+      <div class="static-card static-card--wide fade-up">
+        <div class="static-card__header">
+          <div class="static-card__icon-box">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+          </div>
+          <div>
+
+            <h3 class="static-card__title">Generated Datasets</h3>
+          </div>
+        </div>
+        <p class="static-card__desc">
+          Complete processed datasets (combining 50,000 persistent Sentinel-2 samples and 12,009 MapBiomas samples in 2025, totaling 62,009 candidate points across the series) available for direct download in Parquet, CSV, and JSON formats on GitHub:
+        </p>
+
+        <div class="data-table-wrapper">
+          <table class="static-data-table">
+            <thead>
+              <tr>
+                <th>Dataset</th>
+                <th>Series / Year</th>
+                <th>Size / Sample Count</th>
+                <th>Downloads (GitHub)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- 50K SERIES -->
+              <tr>
+                <td><strong>Md3 Pivoted Table 2025</strong></td>
+                <td>50k Series · 2025</td>
+                <td>50,000 points · 16 attributes</td>
+                <td class="download-links-cell">
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_50k_2025.csv" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--csv">CSV</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_50k_2025.json" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--json">JSON</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/dados/arquivos_saida/tabela_top3_pivotada_50k_2025.parquet" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--parquet">Parquet</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Md3 Pivoted Table 2024</strong></td>
+                <td>50k Series · 2024</td>
+                <td>50,000 points</td>
+                <td class="download-links-cell">
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_50k_2024.csv" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--csv">CSV</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_50k_2024.json" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--json">JSON</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/dados/arquivos_saida/tabela_top3_pivotada_50k_2024.parquet" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--parquet">Parquet</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Md3 Pivoted Table 2023</strong></td>
+                <td>50k Series · 2023</td>
+                <td>50,000 points</td>
+                <td class="download-links-cell">
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_50k_2023.csv" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--csv">CSV</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_50k_2023.json" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--json">JSON</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/dados/arquivos_saida/tabela_top3_pivotada_50k_2023.parquet" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--parquet">Parquet</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Md3 Pivoted Table 2022</strong></td>
+                <td>50k Series · 2022</td>
+                <td>50,000 points</td>
+                <td class="download-links-cell">
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_50k_2022.csv" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--csv">CSV</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_50k_2022.json" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--json">JSON</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/dados/arquivos_saida/tabela_top3_pivotada_50k_2022.parquet" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--parquet">Parquet</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Md3 Pivoted Table 2021</strong></td>
+                <td>50k Series · 2021</td>
+                <td>50,000 points</td>
+                <td class="download-links-cell">
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_50k_2021.csv" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--csv">CSV</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_50k_2021.json" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--json">JSON</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/dados/arquivos_saida/tabela_top3_pivotada_50k_2021.parquet" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--parquet">Parquet</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Md3 Pivoted Table 2020</strong></td>
+                <td>50k Series · 2020</td>
+                <td>50,000 points</td>
+                <td class="download-links-cell">
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_50k_2020.csv" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--csv">CSV</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_50k_2020.json" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--json">JSON</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/dados/arquivos_saida/tabela_top3_pivotada_50k_2020.parquet" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--parquet">Parquet</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Md3 Pivoted Table 2019</strong></td>
+                <td>50k Series · 2019</td>
+                <td>50,000 points</td>
+                <td class="download-links-cell">
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_50k_2019.csv" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--csv">CSV</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_50k_2019.json" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--json">JSON</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/dados/arquivos_saida/tabela_top3_pivotada_50k_2019.parquet" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--parquet">Parquet</a>
+                </td>
+              </tr>
+
+              <!-- 12K SERIES -->
+              <tr style="background: rgba(24, 54, 45, 0.03);">
+                <td><strong>Md3 Pivoted Table 2025</strong></td>
+                <td>12k Series · 2025</td>
+                <td>12,009 points (5,453 Col 4 S2 + 6,556 Landsat)</td>
+                <td class="download-links-cell">
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_12k_2025.csv" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--csv">CSV</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_12k_2025.json" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--json">JSON</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/dados/arquivos_saida/tabela_top3_pivotada_12k_2025.parquet" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--parquet">Parquet</a>
+                </td>
+              </tr>
+              <tr style="background: rgba(24, 54, 45, 0.03);">
+                <td><strong>Md3 Pivoted Table 2024</strong></td>
+                <td>12k Series · 2024</td>
+                <td>12,034 points</td>
+                <td class="download-links-cell">
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_12k_2024.csv" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--csv">CSV</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_12k_2024.json" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--json">JSON</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/dados/arquivos_saida/tabela_top3_pivotada_12k_2024.parquet" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--parquet">Parquet</a>
+                </td>
+              </tr>
+              <tr style="background: rgba(24, 54, 45, 0.03);">
+                <td><strong>Md3 Pivoted Table 2023</strong></td>
+                <td>12k Series · 2023</td>
+                <td>12,080 points</td>
+                <td class="download-links-cell">
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_12k_2023.csv" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--csv">CSV</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_12k_2023.json" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--json">JSON</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/dados/arquivos_saida/tabela_top3_pivotada_12k_2023.parquet" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--parquet">Parquet</a>
+                </td>
+              </tr>
+              <tr style="background: rgba(24, 54, 45, 0.03);">
+                <td><strong>Md3 Pivoted Table 2022</strong></td>
+                <td>12k Series · 2022</td>
+                <td>12,149 points</td>
+                <td class="download-links-cell">
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_12k_2022.csv" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--csv">CSV</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_12k_2022.json" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--json">JSON</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/dados/arquivos_saida/tabela_top3_pivotada_12k_2022.parquet" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--parquet">Parquet</a>
+                </td>
+              </tr>
+              <tr style="background: rgba(24, 54, 45, 0.03);">
+                <td><strong>Md3 Pivoted Table 2021</strong></td>
+                <td>12k Series · 2021</td>
+                <td>12,281 points</td>
+                <td class="download-links-cell">
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_12k_2021.csv" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--csv">CSV</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_12k_2021.json" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--json">JSON</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/dados/arquivos_saida/tabela_top3_pivotada_12k_2021.parquet" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--parquet">Parquet</a>
+                </td>
+              </tr>
+              <tr style="background: rgba(24, 54, 45, 0.03);">
+                <td><strong>Md3 Pivoted Table 2020</strong></td>
+                <td>12k Series · 2020</td>
+                <td>12,386 points</td>
+                <td class="download-links-cell">
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_12k_2020.csv" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--csv">CSV</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_12k_2020.json" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--json">JSON</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/dados/arquivos_saida/tabela_top3_pivotada_12k_2020.parquet" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--parquet">Parquet</a>
+                </td>
+              </tr>
+              <tr style="background: rgba(24, 54, 45, 0.03);">
+                <td><strong>Md3 Pivoted Table 2019</strong></td>
+                <td>12k Series · 2019</td>
+                <td>12,483 points</td>
+                <td class="download-links-cell">
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_12k_2019.csv" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--csv">CSV</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/docs/assets/tabela_top3_12k_2019.json" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--json">JSON</a>
+                  <a href="https://github.com/lapig-ufg/lapig-wribrasil/blob/main/dados/arquivos_saida/tabela_top3_pivotada_12k_2019.parquet" target="_blank" rel="noopener noreferrer" class="data-badge data-badge--parquet">Parquet</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 6. PRODUCT 2 DATASETS -->
+      <div class="static-card static-card--wide fade-up">
+        <div class="static-card__header">
+          <div class="static-card__icon-box">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+          </div>
+          <div>
+            <h3 class="static-card__title">Product 2 Datasets · Field and Image-Based Sample Collection</h3>
+          </div>
+        </div>
+        <p class="static-card__desc">
+          Datasets shown in the Product 2 interactive viewers: the pasture mapping training set, the pasture condition series with SOM-based
+          Clean / Analyze / Remove triage, the field campaign plan, and the 2025 pasture map comparison tables. Direct download from this site.
+        </p>
+        <style>
+          .data-badge--geo { background: #dcfce7; color: #166534; border: 1px solid #bbf7d0; }
+          .data-badge--geo:hover { background: #16a34a; color: #fff; }
+          .static-data-table--p2 td.download-links-cell { display: table-cell; }
+          .static-data-table--p2 td.download-links-cell .data-badge { margin: 0.15rem 0.3rem 0.15rem 0; }
+        </style>
+
+        <div class="data-table-wrapper">
+          <table class="static-data-table static-data-table--p2">
+            <thead>
+              <tr>
+                <th>Dataset</th>
+                <th>Series / Year</th>
+                <th>Size / Sample Count</th>
+                <th>Downloads</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- TRAINING SET -->
+              <tr>
+                <td><strong>Pasture Mapping Training Set</strong><br><small>Collection 4 Sentinel-2 and MapBiomas 85k Landsat points, pasture × non-pasture, by IBGE sheet</small></td>
+                <td>2020–2025</td>
+                <td>36,520 points/yr · 219,120 records</td>
+                <td class="download-links-cell">
+                  <a href="{{ '/assets/downloads/p2/training_set_2020_2025.csv' | relative_url }}" download class="data-badge data-badge--csv">CSV</a>
+                  <a href="{{ '/assets/downloads/p2/training_set_2020_2025_shp.zip' | relative_url }}" download class="data-badge data-badge--geo">SHP (zip)</a>
+                </td>
+              </tr>
+
+              <!-- CONDITION SERIES -->
+              <tr>
+                <td><strong>Pasture Condition Series + SOM Triage</strong><br><small>50k base + MapBiomas pasture points; Top-1 typology, Md3, and SOM 90×90 / 35×35 neuron, purity, posteriors and decisions (Normal and Dirichlet)</small></td>
+                <td>2019–2025 (all years)</td>
+                <td>63,284 locations · 428,866 records</td>
+                <td class="download-links-cell">
+                  <a href="{{ '/assets/downloads/p2/condition_series_som_2019_2025.parquet' | relative_url }}" download class="data-badge data-badge--parquet">Parquet</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Pasture Condition Series + SOM Triage</strong><br><small>Same table split by year</small></td>
+                <td>By year</td>
+                <td>~62,000 records/yr</td>
+                <td class="download-links-cell">
+                  <a href="{{ '/assets/downloads/p2/condition_series_som_2019.csv' | relative_url }}" download class="data-badge data-badge--csv">2019</a>
+                  <a href="{{ '/assets/downloads/p2/condition_series_som_2020.csv' | relative_url }}" download class="data-badge data-badge--csv">2020</a>
+                  <a href="{{ '/assets/downloads/p2/condition_series_som_2021.csv' | relative_url }}" download class="data-badge data-badge--csv">2021</a>
+                  <a href="{{ '/assets/downloads/p2/condition_series_som_2022.csv' | relative_url }}" download class="data-badge data-badge--csv">2022</a>
+                  <a href="{{ '/assets/downloads/p2/condition_series_som_2023.csv' | relative_url }}" download class="data-badge data-badge--csv">2023</a>
+                  <a href="{{ '/assets/downloads/p2/condition_series_som_2024.csv' | relative_url }}" download class="data-badge data-badge--csv">2024</a>
+                  <a href="{{ '/assets/downloads/p2/condition_series_som_2025.csv' | relative_url }}" download class="data-badge data-badge--csv">2025</a>
+                </td>
+              </tr>
+
+              <!-- FIELD PLANNING -->
+              <tr>
+                <td><strong>Field Points with Interpreter Degradation Score</strong><br><small>Goiás 2022: mean / median score, ND / PD / SD class, CVP 2025 vigor</small></td>
+                <td>Field Campaign Planning</td>
+                <td>469 points (463 with coordinates)</td>
+                <td class="download-links-cell">
+                  <a href="{{ '/assets/downloads/p2/field_scored_points_469.csv' | relative_url }}" download class="data-badge data-badge--csv">CSV</a>
+                  <a href="{{ '/assets/downloads/p2/field_scored_points_469.kml' | relative_url }}" download class="data-badge data-badge--geo">KML</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Selected Field Points (3×3 Stratified Random)</strong><br><small>Interpreter class × CVP 2025 vigor strata, sampling weights and inclusion probabilities</small></td>
+                <td>Field Campaign Planning</td>
+                <td>100 points · 9 strata</td>
+                <td class="download-links-cell">
+                  <a href="{{ '/assets/downloads/p2/field_selected_points_100.csv' | relative_url }}" download class="data-badge data-badge--csv">CSV</a>
+                  <a href="{{ '/assets/downloads/p2/field_selected_points_100.kml' | relative_url }}" download class="data-badge data-badge--geo">KML</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Field Routes &amp; Itinerary</strong><br><small>Two campaigns from UFG (Goiânia): daily routes, visit order, distances, driving times and road access</small></td>
+                <td>Campaigns 1 and 2</td>
+                <td>12 days · 4,057 km</td>
+                <td class="download-links-cell">
+                  <a href="{{ '/assets/downloads/p2/field_itinerary_100.csv' | relative_url }}" download class="data-badge data-badge--csv">Itinerary CSV</a>
+                  <a href="{{ '/assets/downloads/p2/field_routes_100.gpkg' | relative_url }}" download class="data-badge data-badge--geo">GPKG</a>
+                  <a href="{{ '/assets/downloads/p2/field_route_campaign_1.kml' | relative_url }}" download class="data-badge data-badge--geo">KML C1</a>
+                  <a href="{{ '/assets/downloads/p2/field_route_campaign_2.kml' | relative_url }}" download class="data-badge data-badge--geo">KML C2</a>
+                </td>
+              </tr>
+
+              <!-- COMPARISON 2025 -->
+              <tr>
+                <td><strong>Pasture Map Comparison 2025 · 0.25° Cells</strong><br><small>Pasture share of 2025a, 2025b, MapBiomas 2025 and GPW 2022 (cultivated / natural), predominant difference (preliminary, threshold ≥ 50)</small></td>
+                <td>2025a × 2025b × MapBiomas × GPW</td>
+                <td>3,144 cells · 186.0 Mha</td>
+                <td class="download-links-cell">
+                  <a href="{{ '/assets/downloads/p2/comparison_2025_cells_025deg.csv' | relative_url }}" download class="data-badge data-badge--csv">CSV</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Pasture Map Comparison 2025 · Summary Tables</strong><br><small>Six differences relative to MapBiomas and the 940-point validation sampling plan by stratum (preliminary)</small></td>
+                <td>2025a × 2025b × MapBiomas × GPW</td>
+                <td>6 categories · 8 strata</td>
+                <td class="download-links-cell">
+                  <a href="{{ '/assets/downloads/p2/comparison_2025_six_differences.csv' | relative_url }}" download class="data-badge data-badge--csv">Six differences</a>
+                  <a href="{{ '/assets/downloads/p2/comparison_2025_validation_plan.csv' | relative_url }}" download class="data-badge data-badge--csv">Validation plan</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

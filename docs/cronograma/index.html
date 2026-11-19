@@ -1,0 +1,369 @@
+---
+layout: page
+title: Project Timeline & Milestones
+eyebrow: Schedule, Stages & Deliverables (TdR 2026-07)
+description: >-
+  Complete chronological schedule of the Cerrado 10 m Pasture Mapping project (June 2026 – January 2027), detailing contractual milestones (Products 1–5), macro-stages, and the current status of the 8 methodological components.
+---
+
+<section class="section" id="cronograma-completo" style="padding-top: 1.5rem;">
+  <!-- 1. HORIZONTAL MILESTONE TRACK -->
+  <div class="status-card" style="margin-bottom: 3rem;">
+    <div class="status-card__info">
+      <span class="agora-pill"><span class="pulso"></span> Where we are</span>
+      <h3>Stage 2 · Field and Image-Based Sample Collection</h3>
+      <p class="sub">
+        <strong>Product 1</strong> (Detailed Sampling Plan &amp; Improvement Strategies) delivered on <strong>17/08/2026</strong>. <strong>Product 2</strong> (Field and Image-Based Sample Collection) delivered on <strong>03/11/2026</strong>. Next delivery: <strong>Product 3</strong> (Annual 10 m Pasture Maps, 2020–2025, &amp; Field-Collected Points), scheduled for <strong>01/12/2026</strong>.
+      </p>
+      <div class="status-card__actions">
+        <a class="landscape-action" href="{{ '/analise-top3/' | relative_url }}">
+          <span>Explore Interactive Map</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="linha-tempo" aria-label="Project milestone timeline">
+      <div class="lt-trilho" id="trilho-page">
+        <div class="lt-prog" id="prog-page" style="width: 66%;"></div>
+      </div>
+      <div class="lt-legenda">
+        <span class="l-ok">Delivered</span>
+        <span class="l-ag">Current / Next Delivery</span>
+        <span class="l-fu">Planned</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. FOUR MACRO-STAGES INTERACTIVE VIEW (FROM REFERENCE HTML) -->
+  <div class="section__eyebrow">Macro-Workflow &amp; Contractual Stages</div>
+  <h2 class="section__title">Five Stages, One per Contractual Product</h2>
+  <p class="section__desc">
+    Each stage corresponds to one contractual product (P1–P5). Click on each stage below to inspect its objective, methodological steps, sub-step progress, responsible team, and deliverable. The highlighted stage indicates our current execution focus.
+  </p>
+
+  <div class="fluxo-etapas" id="fluxo-crono"></div>
+  <div class="detalhe-etapa" id="detalhe-crono"></div>
+
+  <!-- 3. EXPECTED PRODUCTS OVERVIEW -->
+  <div style="margin-top: 3.5rem;">
+    <div class="section__eyebrow">Contractual Outputs</div>
+    <h2 class="section__title">Expected Project Products</h2>
+    <p class="section__desc">
+      Progressive delivery of open geospatial databases, metadata, 10 m pasture maps, property-level land-use trajectories, and Deforestation- and Conversion-Free (DCF) indicators.
+    </p>
+    <div class="produtos-grid">
+      <div class="prod-item"><b>P1</b><span>Detailed Sampling Plan &amp; Sampling Improvement Strategies (Delivered 17/08/2026)</span></div>
+      <div class="prod-item"><b>P2</b><span>Field and Image-Based Sample Collection (Delivered 03/11/2026)</span></div>
+      <div class="prod-item prod-item--active"><b>P3</b><span>Annual High-Resolution Pasture Maps (10 m, 2020–2025) &amp; Field-Collected Points (Due 01/12/2026)</span></div>
+      <div class="prod-item"><b>P4</b><span>Property-Level Trajectories, DCF Indicators &amp; Pasture Restoration (Due 05/01/2027)</span></div>
+      <div class="prod-item"><b>P5</b><span>Final Report (Due 11/01/2027)</span></div>
+    </div>
+  </div>
+
+  <!-- 4. DETAILED METHODOLOGICAL COMPONENTS (PRODUCT 1 & 2 REPORTS) + NEXT STEPS -->
+  <div style="margin-top: 4rem;">
+    <div class="section__eyebrow">Granular Technical Tracking</div>
+    <h2 class="section__title">Detailed Status of the 18 Methodological Components</h2>
+    <p class="section__desc">
+      Breakdown of the eight technical components established in the Product 1 Report (Detailed Sampling Plan and Sampling Improvement Strategies — August 17, 2026) and updated in the Product 2 Report (November 3, 2026), tracking data assembly, metric extraction, dual filtering, visual inspection, and field validation, plus the pasture base map training set and 2025 vigor maps added in Product 2 (components 09–10), followed by the next methodological steps toward the 2020–2025 maps (components 11–14) and the property-level analyses of Product 4 (components 15–18).
+    </p>
+
+    <div class="timeline">
+      <div class="timeline__item done">
+        <div class="timeline__date">Component 01 · Status: Assembled</div>
+        <div class="timeline__title">1. Field Reference Base (In Situ Data)</div>
+        <div class="timeline__desc">Polygons of approximately 1 ha surveyed in the field across the Cerrado biome; classified across 7 pasture condition categories, with unlabeled units retained without a consolidated class for unsupervised analysis.</div>
+      </div>
+
+      <div class="timeline__item done">
+        <div class="timeline__date">Component 02 · Status: Extracted</div>
+        <div class="timeline__title">2. Sentinel-2 Spectral-Temporal Series</div>
+        <div class="timeline__desc">Monthly composites (2020–2025) extracted for all reference polygons and candidate points using ~60-day moving window joint medians (NDVI, NDWI,CAI/SWIR ratios); audit of valid observations in progress.</div>
+      </div>
+
+      <div class="timeline__item done">
+        <div class="timeline__date">Component 03 · Status: Extracted</div>
+        <div class="timeline__title">3. Annual Latent Embeddings (AlphaEarth Foundations)</div>
+        <div class="timeline__desc">64-dimensional AlphaEarth Foundations vectors extracted per year (2020–2025); verification and L2 norm renormalization of mean reference vectors applied prior to cosine similarity calculation.</div>
+      </div>
+
+      <div class="timeline__item done">
+        <div class="timeline__date">Component 04 · Status: Assembled</div>
+        <div class="timeline__title">4. Candidate Points Universe (62,009 Points)</div>
+        <div class="timeline__desc">62,009 candidate samples assembled with full provenance preserved (50,000 persistent vigor-stratified Sentinel-2 points + 5,453 Col. 4 S2 points + 6,556 Landsat 85k validation points), structured into Inclusive (62,009) and Collection 11 Agreement (56,952) sensitivity scenarios.</div>
+      </div>
+
+      <div class="timeline__item done">
+        <div class="timeline__date">Component 05 · Status: Applied</div>
+        <div class="timeline__title">5. Embedding-Based Similarity Filtering</div>
+        <div class="timeline__desc">Top-1 similarity against the classified field references and the md3 agreement indicator computed for all 428,866 candidate point-year records (63,284 locations, 2019–2025); the transferred preliminary category feeds the SOM stage, and the 4,079 records (1.0%) without a transferred category were removed.</div>
+      </div>
+
+      <div class="timeline__item done">
+        <div class="timeline__date">Component 06 · Status: Applied</div>
+        <div class="timeline__title">6. SOM-Based Filtering (Self-Organizing Maps)</div>
+        <div class="timeline__desc">Final configuration: a single 90×90 grid (8,100 neurons) trained on all years, with Dirichlet-Multinomial smoothing (a 35×35 grid and Normal-Normal smoothing were tested for comparison). Of the 428,866 candidate records, 219,810 were kept (CLEAN, 51.3%), 65,369 were flagged for CBERS-4A inspection (ANALYZE, 15.2%), and 143,687 were removed (REMOVE, 33.5%); 92.3% of the 2020–2025 CLEAN records are productive pasture.</div>
+      </div>
+
+      <div class="timeline__item current">
+        <div class="timeline__date">Component 07 · Status: Sample Selected</div>
+        <div class="timeline__title">7. CBERS-4A Visual Inspection (~2 m Resolution)</div>
+        <div class="timeline__desc">Stratified sample of 971 locations (one year each, 2020–2025) drawn from the CLEAN and ANALYZE records across 14 strata (7 categories × 2 SOM decisions): up to 100 CLEAN and 50 ANALYZE per category, with all available CLEAN locations taken for the two rarest classes. Interpretation on pan-sharpened 2 m CBERS-4A imagery with a blind protocol has not yet started.</div>
+      </div>
+
+      <div class="timeline__item current">
+        <div class="timeline__date">Component 08 · Status: Revisit Scheduled</div>
+        <div class="timeline__title">8. Field Data Collection &amp; Map Validation</div>
+        <div class="timeline__desc">100 points from the 2022 Goiás field survey selected for revisit by stratified random sampling over nine degradation × 2025 vigor strata (11 or 12 points each). Campaigns scheduled for November 9–16 and November 23–27, 2026, to check whether each disagreement comes from change since 2022 or from error in the vigor map.</div>
+      </div>
+
+      <div class="timeline__item done">
+        <div class="timeline__date">Component 09 · Status: Complete</div>
+        <div class="timeline__title">9. Pasture Base Map Training Set</div>
+        <div class="timeline__desc">New pasture / non-pasture training set for 2020–2025 using only visually interpreted samples, with no map-derived samples or map-based filters: 36,520 points per year (about 12,500 pasture and 24,000 non-pasture), 219,120 point-year records in total, linked to the 176 IBGE map sheets of the Cerrado (maximum 500 samples per sheet).</div>
+      </div>
+
+      <div class="timeline__item done">
+        <div class="timeline__date">Component 10 · Status: Generated (3 Versions)</div>
+        <div class="timeline__title">10. 2025 Pasture Vigor Maps</div>
+        <div class="timeline__desc">Sentinel-2 vigor maps for 2025 generated for three candidate pasture base maps: 2025a (new training set), 2025b (2025a plus geographic coordinates), and persistent MapBiomas pasture (2020–2025). Versions 2025a and 2025b map 52.9 and 52.8 Mha of pasture, differ on 1.0% of the Cerrado, and agree with MapBiomas Collection 4 on about 92%.</div>
+      </div>
+
+      <div class="timeline__item future">
+        <div class="timeline__date">Component 11 · Status: Next Step</div>
+        <div class="timeline__title">11. Pasture Base Map Choice (2025 Validation Sample)</div>
+        <div class="timeline__desc">Interpretation of a 940-point stratified random sample over the eight strata of the 2025a × 2025b × MapBiomas crossing, estimating the accuracy of 2025a, 2025b, MapBiomas, and Global Pasture Watch with a single sample (Stehman, 2014) to choose the pasture base map for the full series.</div>
+      </div>
+
+      <div class="timeline__item future">
+        <div class="timeline__date">Component 12 · Status: Next Step</div>
+        <div class="timeline__title">12. Training Set Consolidation</div>
+        <div class="timeline__desc">Corroboration rates from the CBERS-4A inspection, by category and SOM decision, will decide whether ANALYZE records are recovered for training and whether the rare categories (Pasto com Lenhosas, Miscelânea) are merged before the Random Forest training.</div>
+      </div>
+
+      <div class="timeline__item future">
+        <div class="timeline__date">Component 13 · Status: Next Step</div>
+        <div class="timeline__title">13. Annual 10 m Pasture &amp; Vigor Maps (2020–2025)</div>
+        <div class="timeline__desc">Extension of pasture and vigor mapping to the full 2020–2025 series with the chosen base map, using the visually interpreted training set (36,520 points per year, 176 IBGE map sheets); the five border sheets without samples will require neighbor-sheet models or added samples (Product 3, December 1, 2026).</div>
+      </div>
+
+      <div class="timeline__item future">
+        <div class="timeline__date">Component 14 · Status: Next Step</div>
+        <div class="timeline__title">14. Pasture Condition Classification (Random Forest)</div>
+        <div class="timeline__desc">Random Forest training for the pasture condition categories with the approved samples, using spatial blocks to minimize autocorrelation leakage between training and evaluation, followed by independent validation with image and field data.</div>
+      </div>
+
+      <div class="timeline__item current">
+        <div class="timeline__date">Component 15 · Status: Initiated (Product 4)</div>
+        <div class="timeline__title">15. Land-Tenure &amp; Environmental Database</div>
+        <div class="timeline__desc">Assembly of the LAPIG land-tenure and environmental database (SIGEF + SICAR + FBDS permanent preservation areas) to integrate the 10 m pasture maps with rural property boundaries.</div>
+      </div>
+
+      <div class="timeline__item future">
+        <div class="timeline__date">Component 16 · Status: Planned (Product 4)</div>
+        <div class="timeline__title">16. Property-Level Land-Use Trajectories</div>
+        <div class="timeline__desc">Cross-tabulation of the pasture maps with MapBiomas (1985–2025) and PRODES to reconstruct native vegetation → pasture → cropland trajectories, with environmental liabilities and assets aggregated by rural property, municipality, state, biome, and watershed.</div>
+      </div>
+
+      <div class="timeline__item future">
+        <div class="timeline__date">Component 17 · Status: Planned (Product 4)</div>
+        <div class="timeline__title">17. DCF Indicators: Soy Conversion Risk</div>
+        <div class="timeline__desc">Property-level soy conversion potential from land use, native vegetation cover, pasture degradation, slope/aptitude, and property boundaries (2024–2030 scenarios), together with the Forest Code compliance balance (Legal Reserve and APP deficits/surpluses).</div>
+      </div>
+
+      <div class="timeline__item future">
+        <div class="timeline__date">Component 18 · Status: Planned (Product 4)</div>
+        <div class="timeline__title">18. Pasture Restoration Potential</div>
+        <div class="timeline__desc">Property-level pasture restoration potential from GPP trends, vegetative vigor, bare soil exposure, and historical land-use persistence.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+(function() {
+  var inicio = "2026-06-12", fim = "2027-01-11";
+  var marcos = [
+    { id: "K",  rot: "Kick-off",  data: "2026-06-12", st: "ok" },
+    { id: "P1", rot: "Product 1", data: "2026-08-17", st: "ok" },
+    { id: "P2", rot: "Product 2", data: "2026-11-03", st: "ok" },
+    { id: "P3", rot: "Product 3", data: "2026-12-01", st: "fu", cima: true },
+    { id: "P4", rot: "Product 4", data: "2027-01-05", st: "fu" },
+    { id: "P5", rot: "Product 5", data: "2027-01-11", st: "fu", cima: true }
+  ];
+  var etapas = [
+    {
+      n: 1, st: "ok", nome: "Detailed Sampling Plan",
+      curto: "Field reference base, 62,009 candidate points, and dual-filter curation design.",
+      periodo: "Jun – Aug/2026",
+      produto: "P1 · Detailed sampling plan & sampling improvement strategies (Delivered 17/08/2026)",
+      objetivo: "Document a traceable strategy to expand the sample set from field references, reduce pseudo-labeling errors through independent filters, select samples for visual inspection, and prepare a database suitable for Random Forest training and validation.",
+      como: [
+        "Consolidation of in situ field reference polygons (~1 ha; classified into 7 categories plus unlabeled units).",
+        "Expansion to 62,009 candidate points (50,000 persistent Sentinel-2 vigor-stratified points + 12,009 MapBiomas S2/Landsat points).",
+        "Extraction of monthly Sentinel-2 time series (2020–2025) and 64-D AlphaEarth Foundations annual embeddings.",
+        "Dual-filter curation design: L2-normalized Top-3 cosine similarity (md3) + Self-Organizing Maps (SOM) + CBERS-4A (2 m) blind inspection."
+      ],
+      equipe: "L. G. Ferreira · L. Baumann · V. Mesquita · B. S. Oliveira · N. Teles · W. Ladeira · A. P. Matos · A. R. Falcão",
+      passos: [["Field Reference Base", "ok"], ["Candidate Points Universe (62,009)", "ok"], ["Sentinel-2 & 64-D Embedding Extraction", "ok"], ["Dual-Filter Curation Design", "ok"], ["Product 1 Report", "ok"]],
+      icone: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 44s14-12.5 14-24a14 14 0 1 0-28 0c0 11.5 14 24 14 24z"/><circle cx="24" cy="20" r="5"/></svg>'
+    },
+    {
+      n: 2, st: "ok", nome: "Field and Image-Based Sample Collection",
+      curto: "SOM filtering, CBERS-4A inspection sample, new training set, and 2025 vigor maps.",
+      periodo: "Aug – Nov/2026",
+      produto: "P2 · Field and Image-Based Sample Collection (Delivered 03/11/2026)",
+      objetivo: "Filter the expanded sample set, select points for high-resolution image inspection, build a pasture training set free of map-derived samples, produce the first 2025 pasture vigor maps, and design the field revisit campaign.",
+      como: [
+        "Embedding similarity (Top-1 and md3) computed for 428,866 candidate point-year records (63,284 locations, 2019–2025).",
+        "SOM filtering with a single 90×90 grid and Dirichlet-Multinomial smoothing: 219,810 records kept (CLEAN), 65,369 flagged (ANALYZE), 143,687 removed (REMOVE).",
+        "Stratified CBERS-4A inspection sample of 971 locations (7 categories × CLEAN/ANALYZE).",
+        "New pasture / non-pasture training set: 36,520 visually interpreted points per year (2020–2025) across 176 IBGE map sheets.",
+        "2025 pasture vigor maps for three candidate base maps (2025a, 2025b, persistent) and a 940-point validation sample.",
+        "Field revisit design: 100 Goiás 2022 points stratified by degradation × 2025 vigor."
+      ],
+      equipe: "L. G. Ferreira · L. Baumann · V. Mesquita · B. S. Oliveira · N. Teles · W. Ladeira · A. P. Matos · A. R. Falcão",
+      passos: [["Embedding Similarity Filtering", "ok"], ["SOM Filtering (90×90, Dirichlet-Multinomial)", "ok"], ["CBERS-4A Inspection Sample (971 points)", "ok"], ["Pasture Base Map Training Set", "ok"], ["2025 Vigor Maps (3 versions)", "ok"], ["Field Revisit Design (100 points)", "ok"], ["Product 2 Report", "ok"]],
+      icone: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="21" cy="21" r="13"/><path d="M31 31l11 11"/><path d="M15 21l4 4 8-8"/></svg>'
+    },
+    {
+      n: 3, st: "agora", nome: "10 m Pasture Mapping",
+      curto: "Annual 10 m pasture and vigor maps (2020–2025) and field-collected points.",
+      periodo: "Nov – Dec/2026",
+      produto: "P3 · Annual 10 m pasture maps (2020–2025) + field-collected points (Due 01/12/2026)",
+      objetivo: "Produce operational 10 m annual pasture maps across the Cerrado biome (2020–2025), separating planted pasture from native vegetation and classifying pasture vigor and condition, supported by image interpretation and field data.",
+      como: [
+        "Interpretation of the 971 CBERS-4A points to estimate label corroboration by category and SOM decision.",
+        "Interpretation of the 940-point validation sample to compare 2025a, 2025b, and MapBiomas and choose the pasture base map.",
+        "Extension of pasture and vigor mapping to 2020–2025 with the chosen base map in Google Earth Engine.",
+        "Random Forest training for pasture condition categories with the approved samples.",
+        "Field campaigns in Goiás (November 9–16 and 23–27, 2026) revisiting 100 stratified points."
+      ],
+      equipe: "V. Mesquita · B. S. Oliveira · N. Teles · W. Ladeira",
+      passos: [["CBERS-4A Interpretation (971 points)", "agora"], ["Validation Sample & Base Map Choice (940 points)", "agora"], ["Field Campaigns (Nov 9–16 and 23–27)", "fu"], ["2020–2025 10 m Pasture & Vigor Maps", "fu"], ["Condition-Category Random Forest", "fu"], ["Product 3 Report", "fu"]],
+      icone: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="16" width="16" height="16" rx="2"/><path d="M16 22H6v4h10M32 22h10v4H32M24 16v-6M20 10h8"/><path d="M8 40c6-4 12-4 16 0s10 4 16 0"/></svg>'
+    },
+    {
+      n: 4, st: "parcial", nome: "Property-Level Trajectories & DCF Indicators",
+      curto: "Land-tenure integration, land-use trajectories, soy conversion risk, and restoration potential.",
+      periodo: "Oct/2026 – Jan/2027",
+      produto: "P4 · Property-level trajectories, DCF indicators & pasture restoration (Due 05/01/2027)",
+      objetivo: "Integrate the 10 m pasture maps with rural property boundaries and historical series to reconstruct land-use trajectories, and generate indicators of soy conversion risk and pasture restoration potential at the rural property level.",
+      como: [
+        "LAPIG land-tenure & environmental database: SIGEF + SICAR + FBDS permanent preservation areas (APPs).",
+        "Cross-tabulation with MapBiomas (1985–2025) and PRODES: native vegetation → pasture → cropland trajectories.",
+        "Soy conversion potential: land use, native vegetation cover, pasture degradation, slope/aptitude, and property boundaries (2024–2030 scenarios).",
+        "Pasture restoration potential: GPP trends, vegetative vigor, bare soil exposure, and historical land-use persistence per property.",
+        "Forest Code environmental compliance balance (Legal Reserve & APP deficits/surpluses)."
+      ],
+      equipe: "B. S. Oliveira · L. G. Ferreira",
+      passos: [["Land-Tenure Base Assembly", "agora"], ["Property-Level Trajectories", "fu"], ["Conversion Risk Indicators", "fu"], ["Restoration Potential Indicators", "fu"], ["Product 4 Report", "fu"]],
+      icone: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14l12-6 12 6 12-6v26l-12 6-12-6-12 6z"/><path d="M18 8v26M30 14v26"/></svg>'
+    },
+    {
+      n: 5, st: "fu", nome: "Final Report",
+      curto: "Consolidated technical synthesis and open publication of data and code.",
+      periodo: "Jan/2027",
+      produto: "P5 · Final report (Due 11/01/2027)",
+      objetivo: "Consolidate the methods, results, and products of the project in a final technical report and publish all datasets and reproducible scripts openly.",
+      como: [
+        "Consolidated final technical synthesis of Products 1–4.",
+        "Full open-science publication of datasets and reproducible scripts on GitHub and Zenodo."
+      ],
+      equipe: "Full LAPIG/UFG & WRI Brasil Team",
+      passos: [["Final Synthesis Report", "fu"], ["Open Data & Code Repository", "fu"]],
+      icone: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4h18l8 8v32H12z"/><path d="M30 4v8h8M18 22h14M18 29h14M18 36h9"/></svg>'
+    }
+  ];
+
+  var tr = document.getElementById("trilho-page");
+  var pr = document.getElementById("prog-page");
+  if (tr && pr) {
+    var t0 = +new Date(inicio + "T12:00:00"), t1 = +new Date(fim + "T12:00:00");
+    var hoje = Date.now();
+    var pos = function(d) {
+      return Math.max(0, Math.min(100, (+new Date(d + "T12:00:00") - t0) / (t1 - t0) * 100));
+    };
+    var ph = Math.max(0, Math.min(100, (hoje - t0) / (t1 - t0) * 100));
+    pr.style.width = ph.toFixed(1) + "%";
+    tr.insertAdjacentHTML("beforeend", '<div class="lt-hoje" style="left:' + ph.toFixed(1) + '%">Today</div>');
+    tr.insertAdjacentHTML("beforeend", '<div class="marco agora" style="left:' + ph.toFixed(1) + '%" title="Today"></div>');
+
+    var fmt = function(d) {
+      return new Date(d + "T12:00:00").toLocaleDateString("en-US", { day: "2-digit", month: "short" });
+    };
+    marcos.forEach(function(m) {
+      var x = pos(m.data).toFixed(1);
+      tr.insertAdjacentHTML(
+        "beforeend",
+        '<div class="marco ' + m.st + '" style="left:' + x + '%" title="' + m.rot + '">' + (m.st === "ok" ? "✓" : "") + '</div>' +
+        '<div class="marco-rot' + (m.cima ? " cima" : "") + '" style="left:' + x + '%"><b>' + m.rot + '</b>' + fmt(m.data) + '</div>'
+      );
+    });
+  }
+
+  var selo = {
+    ok: ["ok", "Completed"],
+    agora: ["agora", "In Progress"],
+    parcial: ["parcial", "Initiated"],
+    fu: ["fu", "Planned"]
+  };
+  var fluxoEl = document.getElementById("fluxo-crono");
+  var detalheEl = document.getElementById("detalhe-crono");
+
+  function mostrarDetalhe(i) {
+    var e = etapas[i];
+    var ic = { ok: "✓", agora: "•", fu: "" };
+    detalheEl.innerHTML =
+      '<div>' +
+        '<div class="section__eyebrow">Stage ' + e.n + '</div>' +
+        '<h3 class="detalhe-etapa__title">' + e.nome + '</h3>' +
+        '<span class="detalhe-etapa__periodo">' + e.periodo + '</span>' +
+        '<p class="detalhe-etapa__obj">' + e.objetivo + '</p>' +
+        '<div class="subpassos"><strong class="subpassos__label">Sub-step Progress</strong>' +
+          e.passos.map(function(p) {
+            return '<div class="sp ' + p[1] + '"><i>' + ic[p[1]] + '</i><span>' + p[0] + '</span>' +
+              (p[1] === "agora" ? ' <span class="selo-etapa agora">active</span>' : '') +
+              '</div>';
+          }).join("") +
+        '</div>' +
+      '</div>' +
+      '<div>' +
+        '<strong class="detalhe-etapa__how-title">Methodological Execution</strong>' +
+        '<ul class="detalhe-etapa__list">' + e.como.map(function(c) { return '<li>' + c + '</li>'; }).join("") + '</ul>' +
+        '<p class="detalhe-etapa__meta"><strong>Team:</strong> ' + e.equipe + '</p>' +
+        '<p class="detalhe-etapa__meta"><strong>Deliverable:</strong> ' + e.produto + '</p>' +
+      '</div>';
+
+    fluxoEl.querySelectorAll(".etapa-card").forEach(function(d, j) {
+      d.classList.toggle("is-selected", j === i);
+    });
+  }
+
+  if (fluxoEl && detalheEl) {
+    fluxoEl.innerHTML = etapas.map(function(e, i) {
+      return '<div class="etapa-card ' + e.st + '" data-i="' + i + '">' +
+        (e.st === "agora" ? '<span class="aqui-badge">We are here</span>' : '') +
+        '<div class="etapa-card__icone">' + e.icone + '</div>' +
+        '<div class="etapa-card__num">Stage ' + e.n + ' · ' + e.periodo + '</div>' +
+        '<h3 class="etapa-card__title">' + e.nome + '</h3>' +
+        '<p class="etapa-card__desc">' + e.curto + '</p>' +
+        '<span class="selo-etapa ' + selo[e.st][0] + '">' + selo[e.st][1] + '</span>' +
+      '</div>';
+    }).join("");
+
+    fluxoEl.querySelectorAll(".etapa-card").forEach(function(d) {
+      d.addEventListener("click", function() {
+        mostrarDetalhe(+d.dataset.i);
+      });
+    });
+
+    var activeIdx = etapas.findIndex(function(e) { return e.st === "agora"; });
+    mostrarDetalhe(activeIdx >= 0 ? activeIdx : 0);
+  }
+})();
+</script>
+

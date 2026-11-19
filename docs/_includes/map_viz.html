@@ -1,0 +1,225 @@
+<!-- ═══════════════════════════════════════════════════════
+       VISUALIZATIONS — MD3 INTERACTIVE MAP
+  ═══════════════════════════════════════════════════════ -->
+  <section class="section--alt reveal" id="visualizacoes" style="padding-top: 1.5rem;">
+    <div class="section__inner">
+      <div class="map-viz" style="margin-top: 0;">
+        <!-- MAP WRAPPER -->
+        <div class="map-container">
+          <div id="map-amostras"></div>
+          
+          <!-- MAP CONTROLS OVERLAY -->
+          <div class="map-controls-overlay">
+            <button class="map-btn map-btn--reset" id="map-reset" title="Reset to full Cerrado / Brazil view">
+              Reset View
+            </button>
+            <button class="map-btn map-btn--draw" id="btn-draw-rect" title="Draw rectangle to filter samples in custom area">
+              Box Selection
+            </button>
+            <button class="map-btn map-btn--clear-rect" id="btn-clear-rect" title="Clear rectangle selection" style="display: none;">
+              Clear Selection
+            </button>
+            <select class="map-btn map-select" id="map-basemap-select" title="Change background map layer">
+              <option value="gray" selected>Light Gray</option>
+              <option value="satellite">Satellite</option>
+              <option value="topo">Topo</option>
+            </select>
+          </div>
+
+          <div class="map-selection-hint" id="map-selection-hint" style="display: none;">
+            <span><strong>Selection Mode Active:</strong> Click and drag on the map to define the bounding box.</span>
+          </div>
+        </div>
+
+        <!-- PANEL -->
+        <div class="map-panel">
+          <!-- Counter Card -->
+          <div class="map-panel__card map-counter">
+            <div class="map-counter__number" id="counter-number">50,000</div>
+            <div class="map-counter__label" id="counter-label">MapBiomas Samples (50k-Series · Year 2025)</div>
+            <div class="map-counter__sub" id="counter-sub">100% of points visible</div>
+          </div>
+
+          <!-- UNIFIED FILTER CARD -->
+          <div class="map-panel__card filter-card">
+            <div class="filter-card__header">
+              <div class="filter-card__title">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+                </svg>
+                Filters
+                <span class="filter-badge" id="active-filters-count">Default</span>
+              </div>
+              <button type="button" class="btn-clear-filters" id="btn-clear-filters" title="Reset all filters to default">
+                Clear Filters
+              </button>
+            </div>
+
+            <!-- DATASET SELECTOR (50k vs 12k) -->
+            <div class="dataset-select-group">
+              <label class="filter-label">Sample Dataset</label>
+              <div class="dataset-chips">
+                <button type="button" class="dataset-chip active" data-dataset="50k" id="btn-dataset-50k">
+                  <strong>50k Series</strong>
+                  <small>Stratified CVP (50,000 pts/yr)</small>
+                </button>
+                <button type="button" class="dataset-chip" data-dataset="12k" id="btn-dataset-12k">
+                  <strong>12k Series</strong>
+                  <small>Pasture + 85k (12,395 pts/yr)</small>
+                </button>
+              </div>
+            </div>
+
+            <!-- Search input -->
+            <div class="search-container">
+              <input type="text" id="search-input" class="search-input" placeholder="Search ID, Target FID, Typology or Coords...">
+            </div>
+
+            <!-- Accordion Filter Sections -->
+            <div class="filter-accordion">
+              <!-- 1. ANALYSIS YEAR -->
+              <div class="filter-item open">
+                <button type="button" class="filter-item__header" data-target="filter-body-year">
+                  <span id="year-filter-title">Analysis Year (50k Series · 50,000 pts)</span>
+                  <span class="filter-item__icon">▾</span>
+                </button>
+                <div class="filter-item__body" id="filter-body-year">
+                  <div class="year-selector-grid" id="year-selector-grid">
+                    <label class="year-chip active"><input type="radio" name="year-radio" value="2025" checked> 2025</label>
+                    <label class="year-chip"><input type="radio" name="year-radio" value="2024"> 2024</label>
+                    <label class="year-chip"><input type="radio" name="year-radio" value="2023"> 2023</label>
+                    <label class="year-chip"><input type="radio" name="year-radio" value="2022"> 2022</label>
+                    <label class="year-chip"><input type="radio" name="year-radio" value="2021"> 2021</label>
+                    <label class="year-chip"><input type="radio" name="year-radio" value="2020"> 2020</label>
+                    <label class="year-chip"><input type="radio" name="year-radio" value="2019"> 2019</label>
+                  </div>
+                  <small class="filter-note">Loads high-resolution sample points for the selected year.</small>
+                </div>
+              </div>
+
+              <!-- 2. VIGOR (CLASS_CVP) -->
+              <div class="filter-item open">
+                <button type="button" class="filter-item__header" data-target="filter-body-vigor">
+                  <span>Pasture Condition (CVP Vigor)</span>
+                  <span class="filter-item__icon">▾</span>
+                </button>
+                <div class="filter-item__body" id="filter-body-vigor">
+                  <div class="vigor-checkboxes">
+                    <label class="checkbox-label">
+                      <input type="checkbox" class="vigor-checkbox" value="1" checked>
+                      <span class="vigor-tag vigor-1">Vigor 1</span>
+                      <span class="vigor-desc">High vigor / biomass</span>
+                    </label>
+                    <label class="checkbox-label">
+                      <input type="checkbox" class="vigor-checkbox" value="2" checked>
+                      <span class="vigor-tag vigor-2">Vigor 2</span>
+                      <span class="vigor-desc">Medium vigor</span>
+                    </label>
+                    <label class="checkbox-label">
+                      <input type="checkbox" class="vigor-checkbox" value="3" checked>
+                      <span class="vigor-tag vigor-3">Vigor 3</span>
+                      <span class="vigor-desc">Low vigor</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 3. MD3 SIMILARITY -->
+              <div class="filter-item open">
+                <button type="button" class="filter-item__header" data-target="filter-body-md3">
+                  <span>Cosine Similarity (Md3 Threshold)</span>
+                  <span class="filter-item__icon">▾</span>
+                </button>
+                <div class="filter-item__body" id="filter-body-md3">
+                  <div class="md3-slider-wrapper">
+                    <div class="md3-slider-label">
+                      <span>Minimum Cutoff:</span>
+                      <strong id="md3-val-display">Md3 ≥ 0.00</strong>
+                    </div>
+                    <input type="range" id="md3-slider" min="0.00" max="0.95" step="0.01" value="0.00" class="md3-slider">
+                    <div class="md3-chips">
+                      <button type="button" class="md3-chip active" data-val="0.00">All</button>
+                      <button type="button" class="md3-chip" data-val="0.70">≥ 0.70</button>
+                      <button type="button" class="md3-chip" data-val="0.75">≥ 0.75</button>
+                      <button type="button" class="md3-chip" data-val="0.80">≥ 0.80</button>
+                      <button type="button" class="md3-chip" data-val="0.85">≥ 0.85</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 4. PASTURE TYPOLOGIES -->
+              <div class="filter-item open">
+                <button type="button" class="filter-item__header" data-target="filter-body-classes">
+                  <span>Pasture Typologies</span>
+                  <span class="filter-item__icon">▾</span>
+                </button>
+                <div class="filter-item__body" id="filter-body-classes">
+                  <div class="filter-classes-actions">
+                    <button type="button" class="btn-toggle-all" id="btn-toggle-all">Deselect All</button>
+                  </div>
+                  <ul class="filter-list" id="filter-list">
+                    <!-- populated dynamically by JS -->
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- DUAL CHARTS -->
+          <div class="map-panel__card chart-card">
+            <div class="chart-header">
+              <div class="map-panel__title" id="chart-title">MapBiomas Sample Distribution (50k)</div>
+            </div>
+            <div class="chart-container">
+              <canvas id="chart-classes"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="map-caption" id="map-caption">
+        Points show the spatial distribution of geolocated MapBiomas samples across the Cerrado.
+        Use the bounding box tool or vigor/Md3 filters to explore custom subsets.
+      </p>
+
+      <div class="overlap-table-container" id="overlap-table-container">
+        <div class="overlap-table-header">
+          <h3>Samples in Active Area / Filter (<span id="table-count">0</span> displayed)</h3>
+          <small>Displaying up to the first 100 sample records sorted by cosine similarity.</small>
+        </div>
+        <table class="overlap-table">
+          <thead id="overlap-thead">
+            <tr>
+              <th>Sample ID</th>
+              <th>Target Coords (Lat, Lon)</th>
+              <th>CVP Vigor</th>
+              <th>Reference Match (FID)</th>
+              <th>Assigned Typology</th>
+              <th>Top-1 Similarity</th>
+              <th>Mean Md3</th>
+            </tr>
+          </thead>
+          <tbody id="overlap-tbody">
+            <!-- populated by JS -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- TABLE ACTIONS: DOWNLOAD FILTERED SAMPLES -->
+      <div class="overlap-table-actions" id="overlap-table-actions" style="display: none; margin-top: 1rem; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding: 0.9rem 1.25rem; background: #ffffff; border: 1px solid var(--color-rule); border-radius: 8px; box-shadow: var(--shadow-sm);">
+        <div class="overlap-table-actions__info" style="font-family: var(--font-sans); font-size: 0.88rem; color: #475569;">
+          <span>Active filter subset: <strong id="total-filtered-count" style="color: var(--color-fg);">0</strong> samples matched</span>
+          <span style="display: block; font-size: 0.76rem; color: var(--color-muted); margin-top: 2px;">Export downloads 100% of the geocoded samples matching current bounding box, vigor, Md3, and typology filters.</span>
+        </div>
+        <button type="button" class="btn-download-csv" id="btn-download-filtered-csv" style="display: inline-flex; align-items: center; gap: 0.5rem; background: var(--color-accent); color: #ffffff; border: 1px solid rgba(0,0,0,0.1); padding: 0.55rem 1.2rem; border-radius: 6px; font-family: var(--font-sans); font-weight: 600; font-size: 0.85rem; cursor: pointer; transition: all 0.2s ease;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Download Filtered Samples (CSV)</span>
+        </button>
+      </div>
+    </div>
+  </section>

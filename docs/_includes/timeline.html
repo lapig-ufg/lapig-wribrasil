@@ -1,0 +1,75 @@
+<!-- ═══════════════════════════════════════════════════════
+       TIMELINE — COMPACT MINIMIZED STATUS CARD (HOME)
+       Opens full timeline in a dedicated tab (/cronograma/)
+  ═══════════════════════════════════════════════════════ -->
+<section class="section status-section reveal" id="cronograma">
+  <div class="status-card">
+    <div class="status-card__info">
+      <span class="agora-pill"><span class="pulso"></span> Where we are</span>
+      <h3 id="st-titulo">Stage 2 · Field and Image-Based Sample Collection</h3>
+      <p class="sub" id="st-sub">
+        <strong>Product 1</strong> (Detailed Sampling Plan &amp; Improvement Strategies) delivered on <strong>17/08/2026</strong>. <strong>Product 2</strong> (Field and Image-Based Sample Collection) delivered on <strong>03/11/2026</strong>. Next delivery: <strong>Product 3</strong> (Annual 10 m Pasture Maps, 2020–2025, &amp; Field-Collected Points), scheduled for <strong>01/12/2026</strong>.
+      </p>
+      <div class="status-card__actions">
+        <a class="landscape-action" href="{{ '/cronograma/' | relative_url }}" target="_blank" rel="noopener">
+          <span>Open Full Timeline in New Tab</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="linha-tempo" aria-label="Project milestone timeline">
+      <div class="lt-trilho" id="trilho-home">
+        <div class="lt-prog" id="prog-home" style="width: 66%;"></div>
+      </div>
+      <div class="lt-legenda">
+        <span class="l-ok">Delivered</span>
+        <span class="l-ag">Current / Next Delivery</span>
+        <span class="l-fu">Planned</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+(function() {
+  var inicio = "2026-06-12", fim = "2027-01-11";
+  var marcos = [
+    { id: "K",  rot: "Kick-off",  data: "2026-06-12", st: "ok" },
+    { id: "P1", rot: "Product 1", data: "2026-08-17", st: "ok" },
+    { id: "P2", rot: "Product 2", data: "2026-11-03", st: "ok" },
+    { id: "P3", rot: "Product 3", data: "2026-12-01", st: "fu", cima: true },
+    { id: "P4", rot: "Product 4", data: "2027-01-05", st: "fu" },
+    { id: "P5", rot: "Product 5", data: "2027-01-11", st: "fu", cima: true }
+  ];
+  var tr = document.getElementById("trilho-home");
+  var pr = document.getElementById("prog-home");
+  if (!tr || !pr) return;
+
+  var t0 = +new Date(inicio + "T12:00:00"), t1 = +new Date(fim + "T12:00:00");
+  var hoje = Date.now();
+  var pos = function(d) {
+    return Math.max(0, Math.min(100, (+new Date(d + "T12:00:00") - t0) / (t1 - t0) * 100));
+  };
+  var ph = Math.max(0, Math.min(100, (hoje - t0) / (t1 - t0) * 100));
+  pr.style.width = ph.toFixed(1) + "%";
+  tr.insertAdjacentHTML("beforeend", '<div class="lt-hoje" style="left:' + ph.toFixed(1) + '%">Today</div>');
+  tr.insertAdjacentHTML("beforeend", '<div class="marco agora" style="left:' + ph.toFixed(1) + '%" title="Today"></div>');
+
+  var fmt = function(d) {
+    return new Date(d + "T12:00:00").toLocaleDateString("en-US", { day: "2-digit", month: "short" });
+  };
+  marcos.forEach(function(m) {
+    var x = pos(m.data).toFixed(1);
+    tr.insertAdjacentHTML(
+      "beforeend",
+      '<div class="marco ' + m.st + '" style="left:' + x + '%" title="' + m.rot + '">' + (m.st === "ok" ? "✓" : "") + '</div>' +
+      '<div class="marco-rot' + (m.cima ? " cima" : "") + '" style="left:' + x + '%"><b>' + m.rot + '</b>' + fmt(m.data) + '</div>'
+    );
+  });
+})();
+</script>

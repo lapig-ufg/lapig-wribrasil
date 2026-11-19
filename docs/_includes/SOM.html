@@ -1,0 +1,27 @@
+<!-- ═══════════════════════════════════════════════════════
+       SOM — SELF-ORGANIZING MAPS
+  ═══════════════════════════════════════════════════════ -->
+<section class="section section--alt reveal" id="som-analise">
+  <div class="section__inner">
+    <div class="section__eyebrow">Neural Networks & Time Series Curation</div>
+    <h2 class="section__title">SOM Analysis (Self-Organizing Maps)</h2>
+    <p class="section__desc">
+      Methodology based on 12×12 Kohonen Self-Organizing Maps (144 neurons) for organizing multivariate Sentinel-2 time series,
+      evaluating spectral-temporal neighborhood coherence, and filtering candidate pseudo-labels via Bayesian smoothing.
+    </p>
+
+    <div class="som-development-card fade-up">
+      <div class="som-development-icon">
+        <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.8" style="color: var(--color-accent);"><circle cx="12" cy="12" r="3"></circle><circle cx="6" cy="6" r="2"></circle><circle cx="18" cy="6" r="2"></circle><circle cx="6" cy="18" r="2"></circle><circle cx="18" cy="18" r="2"></circle><line x1="8" y1="7.5" x2="10.5" y2="10"></line><line x1="16" y1="7.5" x2="13.5" y2="10"></line><line x1="8" y1="16.5" x2="10.5" y2="14"></line><line x1="16" y1="16.5" x2="13.5" y2="14"></line></svg>
+      </div>
+      <h3 class="som-development-title">12×12 SOM Topological Curation (144 Neurons)</h3>
+      <div class="som-development-divider"></div>
+      <p class="som-development-status">Component 06 — Under Development</p>
+      <small class="som-development-note" style="display: block; max-width: 720px; margin: 0.8rem auto 0; text-align: left; line-height: 1.6;">
+        • <strong>Input Dimensionality:</strong> Standardized monthly indices (NDVI, EVI, NDII, NDWI, PSRI, CAI) structured as <strong>12×J</strong> for annual cycles or <strong>72×J</strong> for the full 6-year multi-year series (2020–2025).<br>
+        • <strong>Bayesian Smoothing:</strong> Dirichlet-Multinomial smoothing over neuron neighborhood compositions (with Normal-Normal conjugate models evaluated as an alternative) to triage candidates into: <em>Keep</em>, <em>Forward for CBERS-4A Inspection</em>, or <em>Reject</em>.<br>
+        • <strong>Preparation & Quality Controls:</strong> Feature z-score normalization, missing observation handling, monitoring of quantization and topographic errors, seed stability testing, and strict segregation of reference evidence from candidate pseudo-label frequencies.
+      </small>
+    </div>
+  </div>
+</section>
